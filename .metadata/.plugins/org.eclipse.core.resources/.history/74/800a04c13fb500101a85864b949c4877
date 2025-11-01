@@ -1,0 +1,28 @@
+/*
+ * blinky_led.c
+ *
+ *  Created on: Oct 30, 2025
+ *      Author: hi
+ */
+
+#include "blinky_led.h"
+
+void toggle_led_1(){
+	HAL_GPIO_TogglePin(led1_GPIO_Port, led1_Pin);
+}
+
+void toggle_led_2(){
+	HAL_GPIO_TogglePin(led1_GPIO_Port, led1_Pin);
+}
+
+void toggle_led_3(){
+	HAL_GPIO_TogglePin(led1_GPIO_Port, led1_Pin);
+}
+
+void toggle_led_4(){
+	HAL_GPIO_TogglePin(led1_GPIO_Port, led1_Pin);
+}
+
+void toggle_led_5(){
+	HAL_GPIO_TogglePin(led1_GPIO_Port, led1_Pin);
+}

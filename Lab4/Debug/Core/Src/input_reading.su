@@ -1,0 +1,2 @@
+input_reading.c:20:6:button_reading	16	static
+input_reading.c:45:5:isButtonPressed	16	static

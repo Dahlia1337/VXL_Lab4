@@ -1,0 +1,6 @@
+blinky_led.c:10:6:toggle_led_1	8	static
+blinky_led.c:14:6:toggle_led_2	8	static
+blinky_led.c:18:6:toggle_led_3	8	static
+blinky_led.c:22:6:toggle_led_4	8	static
+blinky_led.c:26:6:toggle_led_5	8	static
+blinky_led.c:30:6:button_led	8	static
